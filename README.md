@@ -24,7 +24,8 @@ The ADDM Loop Regulator extends the Agentic Drift-Diffusion Model (ADDM) Framewo
 ### Quick Install
 ```bash
 # Clone or download this repository
-cd addm-loopregulator
+git clone https://github.com/MushroomFleet/ADDM-Agentic-Loop-Regulator
+cd ADDM-Agentic-Loop-Regulator
 
 # Create virtual environment
 python -m venv venv
@@ -251,7 +252,8 @@ standalone/
 ### Development Setup
 ```bash
 # Fork and clone
-git clone https://github.com/your-username/addm-loopregulator.git
+git clone https://github.com/MushroomFleet/ADDM-Agentic-Loop-Regulator
+cd ADDM-Agentic-Loop-Regulator
 
 # Set up environment (same as installation)
 python -m venv venv && venv\Scripts\activate
@@ -267,7 +269,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## 🔗 Links
 
-- [ADDM Framework (Parent)](https://github.com/your-username/addm-framework)
+- [ADDM Framework (Parent)](https://github.com/MushroomFleet/Agentic-DDM-Framework)
 - [OpenRouter API](https://openrouter.ai/)
 - [Research Paper](https://example.com/admd-research)
 
@@ -278,13 +280,16 @@ If you use this software in research:
 ```bibtex
 @software{addm_loopregulator,
   title={ADDM Loop Regulator: Cognitive Loop Control for LLM Chaining},
-  author={ADDM Framework Contributors},
-  url={https://github.com/your-username/addm-loopregulator},
+  author={Drift Johnson},
+  url={https://github.com/MushroomFleet/ADDM-Agentic-Loop-Regulator},
   version={1.0.0},
   year={2025}
 }
 ```
+### Donate:
 
+
+[![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
 ---
 
-**ADDM Loop Regulator**: Because AI decision-making should be as thoughtful as human reasoning. 🧠✨
+**ADDM Loop Regulator**: Because AI decision-making should be as thoughtful as AI reasoning. 🧠✨
